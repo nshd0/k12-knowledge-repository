@@ -1,5 +1,5 @@
 {
-  "checked": "2026-10-01T10:37:02.387898+00:00",
+  "checked": "2026-11-01T10:55:57.214865+00:00",
   "results": [
     {
       "source": "Ministry of Education",
@@ -46,7 +46,7 @@
     {
       "source": "NIPUN Bharat",
       "url": "https://nipunbharat.education.gov.in",
-      "status": "ERROR: HTTPSConnectionPool(host='nipunbharat.education.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='nipunbharat.education.gov.in', port=443) at 0x7fdbed04e2d0>, 'Connection to nipunbharat.education.gov.in timed out. (connect timeout=12)'))",
+      "status": "ERROR: HTTPSConnectionPool(host='nipunbharat.education.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='nipunbharat.education.gov.in', port=443) at 0x7f65dd24e7e0>, 'Connection to nipunbharat.education.gov.in timed out. (connect timeout=12)'))",
       "result": "FAIL"
     },
     {
@@ -58,7 +58,7 @@
     {
       "source": "NCTE",
       "url": "https://ncte.gov.in",
-      "status": "ERROR: HTTPSConnectionPool(host='ncte.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncte.gov.in', port=443) at 0x7fdbed04f860>, 'Connection to ncte.gov.in timed out. (connect timeout=12)'))",
+      "status": "403",
       "result": "FAIL"
     },
     {
@@ -70,7 +70,7 @@
     {
       "source": "NISHTHA",
       "url": "https://itpd.ncert.gov.in",
-      "status": "ERROR: HTTPSConnectionPool(host='itpd.ncert.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='itpd.ncert.gov.in', port=443) at 0x7fdbed04deb0>, 'Connection to itpd.ncert.gov.in timed out. (connect timeout=12)'))",
+      "status": "ERROR: HTTPSConnectionPool(host='itpd.ncert.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='itpd.ncert.gov.in', port=443) at 0x7f65dd24fe30>, 'Connection to itpd.ncert.gov.in timed out. (connect timeout=12)'))",
       "result": "FAIL"
     }
   ]
