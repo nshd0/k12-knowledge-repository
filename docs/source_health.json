@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-01T10:55:57.214865+00:00",
+  "checked": "2026-12-01T22:05:38.120887+00:00",
   "results": [
     {
       "source": "Ministry of Education",
@@ -10,7 +10,7 @@
     {
       "source": "NCERT",
       "url": "https://ncert.nic.in",
-      "status": "ERROR: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "status": "ERROR: HTTPSConnectionPool(host='ncert.nic.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
       "result": "FAIL"
     },
     {
@@ -22,7 +22,7 @@
     {
       "source": "CBSE SARAS Portal",
       "url": "https://saras.cbse.gov.in/saras/Home/Circulars",
-      "status": "403",
+      "status": "ERROR: HTTPSConnectionPool(host='saras.cbse.gov.in', port=443): Max retries exceeded with url: /saras/Home/Circulars (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
       "result": "FAIL"
     },
     {
@@ -46,7 +46,7 @@
     {
       "source": "NIPUN Bharat",
       "url": "https://nipunbharat.education.gov.in",
-      "status": "ERROR: HTTPSConnectionPool(host='nipunbharat.education.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='nipunbharat.education.gov.in', port=443) at 0x7f65dd24e7e0>, 'Connection to nipunbharat.education.gov.in timed out. (connect timeout=12)'))",
+      "status": "ERROR: HTTPSConnectionPool(host='nipunbharat.education.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='nipunbharat.education.gov.in', port=443) at 0x7e2445762000>, 'Connection to nipunbharat.education.gov.in timed out. (connect timeout=12)'))",
       "result": "FAIL"
     },
     {
@@ -70,7 +70,7 @@
     {
       "source": "NISHTHA",
       "url": "https://itpd.ncert.gov.in",
-      "status": "ERROR: HTTPSConnectionPool(host='itpd.ncert.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='itpd.ncert.gov.in', port=443) at 0x7f65dd24fe30>, 'Connection to itpd.ncert.gov.in timed out. (connect timeout=12)'))",
+      "status": "ERROR: HTTPSConnectionPool(host='itpd.ncert.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='itpd.ncert.gov.in', port=443) at 0x7e2445763260>, 'Connection to itpd.ncert.gov.in timed out. (connect timeout=12)'))",
       "result": "FAIL"
     }
   ]

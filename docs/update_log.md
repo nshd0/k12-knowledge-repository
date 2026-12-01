@@ -2,6 +2,7 @@
 
 | Date | Updated By | Changes Made | Files Updated |
 |------|-----------|-------------|---------------|
+| 2026-12-01 | github-actions[bot] | Monthly source health check | docs/source_health.json |
 | 2026-11-01 | github-actions[bot] | Monthly source health check | docs/source_health.json |
 | 2026-10-01 | github-actions[bot] | Monthly source health check | docs/source_health.json |
 | 2026-09-01 | github-actions[bot] | Monthly source health check | docs/source_health.json |
